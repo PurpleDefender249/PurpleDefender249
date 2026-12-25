@@ -2,9 +2,9 @@
 
 <a href="https://github.com/PurpleDefender249"><img src="arcade/ticker-1.svg" alt="RED ATTACKS BLUE DEFENDS PURPLE DOES BOTH" width="100%"></a>
 
-<a href="https://github.com/PurpleDefender249"><img src="arcade/player.svg" alt="Player select. Mutaz. Class: Security analyst, pen tester. Team: Purple: I attack and I defend. Weapons: Linux, Python, Bash, JavaScript. Skill: Writing up breaches clearly. Builds: Tools that spot threats early. Quest: Keep people and companies safe." width="100%"></a>
+<a href="https://github.com/PurpleDefender249"><img src="arcade/player.svg" alt="Player select, with the flag of Sudan waving above. Mutaz. Class: Security analyst, pen tester. Team: Purple: I attack and I defend. Weapons: Linux, Python, Bash, JavaScript. Skill: Writing up breaches clearly. Builds: Tools that spot threats early. Quest: Keep people and companies safe." width="100%"></a>
 
-<a href="https://github.com/PurpleDefender249"><img src="arcade/level.svg" alt="How I play, as a side-scrolling level. 1 RECON: Look around and map the target. 2 ATTACK: Break in, inside my own lab. 3 DETECT: Follow the evidence it leaves. 4 DEFEND: Build the rule that stops it." width="100%"></a>
+<a href="https://github.com/PurpleDefender249"><img src="arcade/level.svg" alt="How I play, as a side-scrolling level. 1 RECON: Look around and map the target. 2 ATTACK: Break in, inside my own lab. 3 DETECT: Follow the evidence it leaves. 4 DEFEND: Build the rule that stops it. The flag of Sudan flies over the castle." width="100%"></a>
 
 <a href="https://github.com/PurpleDefender249"><img src="arcade/gear.svg" alt="Choose your gear. Tools I use: Linux, Kali, Nmap, Metasploit, Wireshark, ELK Stack, Suricata, Wazuh, Python, Bash, JavaScript, AI." width="100%"></a>
 
@@ -112,7 +112,7 @@ The page is far bigger because the trick made every row match. Find out what was
 
 </details>
 
-<a href="https://github.com/PurpleDefender249"><img src="arcade/bonus.svg" alt="Bonus stage. The hero sails a colourful Maltese boat past a honey-coloured harbour town and says Merħba, which means welcome. Unrelated fun fact: I am semi-fluent in Maltese." width="100%"></a>
+<a href="https://github.com/PurpleDefender249"><img src="arcade/bonus.svg" alt="Bonus stage. Signals run between an Arduino board, an ESP32 board and a pink gadget whose screen turns hand signs into words. I build hardware too, with Arduino and ESP32. Team project: it turns sign language into speech." width="100%"></a>
 
 <a href="https://github.com/PurpleDefender249?tab=repositories"><img src="arcade/end.svg" alt="Thanks for playing. Continue? Click to see all my repos." width="100%"></a>
 
@@ -125,7 +125,8 @@ Hi there, I am Mutaz 👋 I am a cybersecurity analyst and a penetration tester.
 - **Attack:** Kali Linux, Nmap, Metasploit
 - **Defend:** ELK Stack, Suricata, Wazuh, Wireshark
 - **Build:** Linux, Python, Bash, JavaScript, AI
+- **Hardware:** Arduino and ESP32, including a group-built gadget that turns sign language into speech
 
-Unrelated fun fact: I am semi-fluent in Maltese.
+🇸🇩
 
 </details>
