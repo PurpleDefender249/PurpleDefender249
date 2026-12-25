@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "skyline-light.svg",
+    "backgroundColor": "#00000000",
+    "foregroundColor": "#1a1033",
+    "strongColor": "#6413e6",
+    "weakColor": "#6b6480",
+    "radarColor": "#8b3dff",
+    "growingAnimation": true,
+    "contribColors": [
+      "#e6e0f5",
+      "#ff8a9a",
+      "#ff2e4d",
+      "#8b3dff",
+      "#2f6bff"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "skyline-dark.svg",
+    "backgroundColor": "#00000000",
+    "foregroundColor": "#f2eefb",
+    "strongColor": "#cdb4ff",
+    "weakColor": "#a9a1bd",
+    "radarColor": "#8b3dff",
+    "growingAnimation": true,
+    "contribColors": [
+      "#2a2347",
+      "#a32540",
+      "#ff4d66",
+      "#9d5cff",
+      "#5f8dff"
+    ]
+  }
+]
